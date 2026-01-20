@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_introduction/build",
+  "command": "/usr/bin/g++   -g -std=gnu++11 -o CMakeFiles/opengl.dir/main.cpp.o -c /home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_introduction/main.cpp",
+  "file": "/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_introduction/main.cpp",
+  "output": "CMakeFiles/opengl.dir/main.cpp.o"
+}
+]

@@ -1,0 +1,74 @@
+[
+{
+  "directory": "/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/build",
+  "command": "/usr/bin/g++ -DCORRECTION -I/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src -g   -O2 -Wall -Wextra -std=c++11 -Wno-comment -Wno-unused-parameter -Wno-unused-function -fopenmp -o CMakeFiles/pgm.dir/projet/src/image/color.cpp.o -c /home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src/image/color.cpp",
+  "file": "/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src/image/color.cpp",
+  "output": "CMakeFiles/pgm.dir/projet/src/image/color.cpp.o"
+},
+{
+  "directory": "/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/build",
+  "command": "/usr/bin/g++ -DCORRECTION -I/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src -g   -O2 -Wall -Wextra -std=c++11 -Wno-comment -Wno-unused-parameter -Wno-unused-function -fopenmp -o CMakeFiles/pgm.dir/projet/src/image/image.cpp.o -c /home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src/image/image.cpp",
+  "file": "/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src/image/image.cpp",
+  "output": "CMakeFiles/pgm.dir/projet/src/image/image.cpp.o"
+},
+{
+  "directory": "/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/build",
+  "command": "/usr/bin/g++ -DCORRECTION -I/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src -g   -O2 -Wall -Wextra -std=c++11 -Wno-comment -Wno-unused-parameter -Wno-unused-function -fopenmp -o CMakeFiles/pgm.dir/projet/src/image/image_zbuffer.cpp.o -c /home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src/image/image_zbuffer.cpp",
+  "file": "/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src/image/image_zbuffer.cpp",
+  "output": "CMakeFiles/pgm.dir/projet/src/image/image_zbuffer.cpp.o"
+},
+{
+  "directory": "/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/build",
+  "command": "/usr/bin/g++ -DCORRECTION -I/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src -g   -O2 -Wall -Wextra -std=c++11 -Wno-comment -Wno-unused-parameter -Wno-unused-function -fopenmp -o CMakeFiles/pgm.dir/projet/src/image/io/image_ppm.cpp.o -c /home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src/image/io/image_ppm.cpp",
+  "file": "/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src/image/io/image_ppm.cpp",
+  "output": "CMakeFiles/pgm.dir/projet/src/image/io/image_ppm.cpp.o"
+},
+{
+  "directory": "/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/build",
+  "command": "/usr/bin/g++ -DCORRECTION -I/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src -g   -O2 -Wall -Wextra -std=c++11 -Wno-comment -Wno-unused-parameter -Wno-unused-function -fopenmp -o CMakeFiles/pgm.dir/projet/src/image/ivec2.cpp.o -c /home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src/image/ivec2.cpp",
+  "file": "/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src/image/ivec2.cpp",
+  "output": "CMakeFiles/pgm.dir/projet/src/image/ivec2.cpp.o"
+},
+{
+  "directory": "/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/build",
+  "command": "/usr/bin/g++ -DCORRECTION -I/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src -g   -O2 -Wall -Wextra -std=c++11 -Wno-comment -Wno-unused-parameter -Wno-unused-function -fopenmp -o CMakeFiles/pgm.dir/projet/src/lib/3d/vec3.cpp.o -c /home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src/lib/3d/vec3.cpp",
+  "file": "/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src/lib/3d/vec3.cpp",
+  "output": "CMakeFiles/pgm.dir/projet/src/lib/3d/vec3.cpp.o"
+},
+{
+  "directory": "/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/build",
+  "command": "/usr/bin/g++ -DCORRECTION -I/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src -g   -O2 -Wall -Wextra -std=c++11 -Wno-comment -Wno-unused-parameter -Wno-unused-function -fopenmp -o CMakeFiles/pgm.dir/projet/src/lib/common/backtrace.cpp.o -c /home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src/lib/common/backtrace.cpp",
+  "file": "/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src/lib/common/backtrace.cpp",
+  "output": "CMakeFiles/pgm.dir/projet/src/lib/common/backtrace.cpp.o"
+},
+{
+  "directory": "/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/build",
+  "command": "/usr/bin/g++ -DCORRECTION -I/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src -g   -O2 -Wall -Wextra -std=c++11 -Wno-comment -Wno-unused-parameter -Wno-unused-function -fopenmp -o CMakeFiles/pgm.dir/projet/src/lib/common/basic_functions.cpp.o -c /home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src/lib/common/basic_functions.cpp",
+  "file": "/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src/lib/common/basic_functions.cpp",
+  "output": "CMakeFiles/pgm.dir/projet/src/lib/common/basic_functions.cpp.o"
+},
+{
+  "directory": "/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/build",
+  "command": "/usr/bin/g++ -DCORRECTION -I/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src -g   -O2 -Wall -Wextra -std=c++11 -Wno-comment -Wno-unused-parameter -Wno-unused-function -fopenmp -o CMakeFiles/pgm.dir/projet/src/lib/common/exception_cpe.cpp.o -c /home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src/lib/common/exception_cpe.cpp",
+  "file": "/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src/lib/common/exception_cpe.cpp",
+  "output": "CMakeFiles/pgm.dir/projet/src/lib/common/exception_cpe.cpp.o"
+},
+{
+  "directory": "/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/build",
+  "command": "/usr/bin/g++ -DCORRECTION -I/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src -g   -O2 -Wall -Wextra -std=c++11 -Wno-comment -Wno-unused-parameter -Wno-unused-function -fopenmp -o CMakeFiles/pgm.dir/projet/src/local/main.cpp.o -c /home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src/local/main.cpp",
+  "file": "/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src/local/main.cpp",
+  "output": "CMakeFiles/pgm.dir/projet/src/local/main.cpp.o"
+},
+{
+  "directory": "/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/build",
+  "command": "/usr/bin/g++ -DCORRECTION -I/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src -g   -O2 -Wall -Wextra -std=c++11 -Wno-comment -Wno-unused-parameter -Wno-unused-function -fopenmp -o CMakeFiles/pgm.dir/projet/src/volume/transfert_function.cpp.o -c /home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src/volume/transfert_function.cpp",
+  "file": "/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src/volume/transfert_function.cpp",
+  "output": "CMakeFiles/pgm.dir/projet/src/volume/transfert_function.cpp.o"
+},
+{
+  "directory": "/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/build",
+  "command": "/usr/bin/g++ -DCORRECTION -I/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src -g   -O2 -Wall -Wextra -std=c++11 -Wno-comment -Wno-unused-parameter -Wno-unused-function -fopenmp -o CMakeFiles/pgm.dir/projet/src/volume/volume.cpp.o -c /home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src/volume/volume.cpp",
+  "file": "/home/lucas/Documents/5A/RenduGraphique/tp_volume_rendering/projet/src/volume/volume.cpp",
+  "output": "CMakeFiles/pgm.dir/projet/src/volume/volume.cpp.o"
+}
+]

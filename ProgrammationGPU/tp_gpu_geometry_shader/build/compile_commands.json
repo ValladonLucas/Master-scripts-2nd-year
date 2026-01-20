@@ -1,0 +1,26 @@
+[
+{
+  "directory": "/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_geometry_shader/build",
+  "command": "/usr/bin/g++  -I/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_geometry_shader/extern -g -std=gnu++11   -g -Wall -Wextra -Wno-comment -Wno-unused-parameter -Wno-unused-function -Wno-unused-variable -o CMakeFiles/openGL_CPE.dir/src/camera.cpp.o -c /home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_geometry_shader/src/camera.cpp",
+  "file": "/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_geometry_shader/src/camera.cpp",
+  "output": "CMakeFiles/openGL_CPE.dir/src/camera.cpp.o"
+},
+{
+  "directory": "/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_geometry_shader/build",
+  "command": "/usr/bin/g++  -I/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_geometry_shader/extern -g -std=gnu++11   -g -Wall -Wextra -Wno-comment -Wno-unused-parameter -Wno-unused-function -Wno-unused-variable -o CMakeFiles/openGL_CPE.dir/src/glhelper.cpp.o -c /home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_geometry_shader/src/glhelper.cpp",
+  "file": "/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_geometry_shader/src/glhelper.cpp",
+  "output": "CMakeFiles/openGL_CPE.dir/src/glhelper.cpp.o"
+},
+{
+  "directory": "/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_geometry_shader/build",
+  "command": "/usr/bin/g++  -I/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_geometry_shader/extern -g -std=gnu++11   -g -Wall -Wextra -Wno-comment -Wno-unused-parameter -Wno-unused-function -Wno-unused-variable -o CMakeFiles/openGL_CPE.dir/src/main.cpp.o -c /home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_geometry_shader/src/main.cpp",
+  "file": "/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_geometry_shader/src/main.cpp",
+  "output": "CMakeFiles/openGL_CPE.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_geometry_shader/build",
+  "command": "/usr/bin/g++  -I/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_geometry_shader/extern -g -std=gnu++11   -g -Wall -Wextra -Wno-comment -Wno-unused-parameter -Wno-unused-function -Wno-unused-variable -o CMakeFiles/openGL_CPE.dir/src/mesh.cpp.o -c /home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_geometry_shader/src/mesh.cpp",
+  "file": "/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_geometry_shader/src/mesh.cpp",
+  "output": "CMakeFiles/openGL_CPE.dir/src/mesh.cpp.o"
+}
+]

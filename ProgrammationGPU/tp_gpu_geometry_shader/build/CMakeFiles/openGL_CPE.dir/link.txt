@@ -1,0 +1,1 @@
+/usr/bin/g++ -g CMakeFiles/openGL_CPE.dir/src/camera.cpp.o CMakeFiles/openGL_CPE.dir/src/glhelper.cpp.o CMakeFiles/openGL_CPE.dir/src/main.cpp.o CMakeFiles/openGL_CPE.dir/src/mesh.cpp.o -o openGL_CPE  /usr/lib/x86_64-linux-gnu/libGLEW.so /usr/lib/x86_64-linux-gnu/libglut.so /usr/lib/x86_64-linux-gnu/libGL.so /usr/lib/x86_64-linux-gnu/libGLU.so 

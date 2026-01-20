@@ -1,0 +1,38 @@
+[
+{
+  "directory": "/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_gpgpu/build",
+  "command": "/usr/bin/g++ -DCORRECTION -I/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_gpgpu/extern -I/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_gpgpu/src/tools -g -std=gnu++11   -g -Wall -Wextra -Wno-comment -Wno-unused-parameter -Wno-unused-function -Wno-unused-variable -g -Wall -Wextra -Wno-comment -Wno-unused-parameter -Wno-unused-function -Wno-unused-variable -g -Wall -Wextra -Wno-comment -Wno-unused-parameter -Wno-unused-function -Wno-unused-variable -o CMakeFiles/programme_1.dir/src/programme_1/main.cpp.o -c /home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_gpgpu/src/programme_1/main.cpp",
+  "file": "/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_gpgpu/src/programme_1/main.cpp",
+  "output": "CMakeFiles/programme_1.dir/src/programme_1/main.cpp.o"
+},
+{
+  "directory": "/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_gpgpu/build",
+  "command": "/usr/bin/g++ -DCORRECTION -I/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_gpgpu/extern -I/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_gpgpu/src/tools -g -std=gnu++11   -g -Wall -Wextra -Wno-comment -Wno-unused-parameter -Wno-unused-function -Wno-unused-variable -g -Wall -Wextra -Wno-comment -Wno-unused-parameter -Wno-unused-function -Wno-unused-variable -g -Wall -Wextra -Wno-comment -Wno-unused-parameter -Wno-unused-function -Wno-unused-variable -o CMakeFiles/programme_2.dir/src/programme_2/main.cpp.o -c /home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_gpgpu/src/programme_2/main.cpp",
+  "file": "/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_gpgpu/src/programme_2/main.cpp",
+  "output": "CMakeFiles/programme_2.dir/src/programme_2/main.cpp.o"
+},
+{
+  "directory": "/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_gpgpu/build",
+  "command": "/usr/bin/g++ -DCORRECTION -I/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_gpgpu/extern -I/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_gpgpu/src/tools -g -std=gnu++11   -g -Wall -Wextra -Wno-comment -Wno-unused-parameter -Wno-unused-function -Wno-unused-variable -g -Wall -Wextra -Wno-comment -Wno-unused-parameter -Wno-unused-function -Wno-unused-variable -g -Wall -Wextra -Wno-comment -Wno-unused-parameter -Wno-unused-function -Wno-unused-variable -o CMakeFiles/programme_3.dir/src/programme_3/main.cpp.o -c /home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_gpgpu/src/programme_3/main.cpp",
+  "file": "/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_gpgpu/src/programme_3/main.cpp",
+  "output": "CMakeFiles/programme_3.dir/src/programme_3/main.cpp.o"
+},
+{
+  "directory": "/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_gpgpu/build/src/tools",
+  "command": "/usr/bin/g++  -I/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_gpgpu/extern -g -std=gnu++11 -o CMakeFiles/tools.dir/camera.cpp.o -c /home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_gpgpu/src/tools/camera.cpp",
+  "file": "/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_gpgpu/src/tools/camera.cpp",
+  "output": "src/tools/CMakeFiles/tools.dir/camera.cpp.o"
+},
+{
+  "directory": "/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_gpgpu/build/src/tools",
+  "command": "/usr/bin/g++  -I/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_gpgpu/extern -g -std=gnu++11 -o CMakeFiles/tools.dir/glhelper.cpp.o -c /home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_gpgpu/src/tools/glhelper.cpp",
+  "file": "/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_gpgpu/src/tools/glhelper.cpp",
+  "output": "src/tools/CMakeFiles/tools.dir/glhelper.cpp.o"
+},
+{
+  "directory": "/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_gpgpu/build/src/tools",
+  "command": "/usr/bin/g++  -I/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_gpgpu/extern -g -std=gnu++11 -o CMakeFiles/tools.dir/mesh.cpp.o -c /home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_gpgpu/src/tools/mesh.cpp",
+  "file": "/home/lucas/Documents/5A/ProgrammationGPU/tp_gpu_gpgpu/src/tools/mesh.cpp",
+  "output": "src/tools/CMakeFiles/tools.dir/mesh.cpp.o"
+}
+]

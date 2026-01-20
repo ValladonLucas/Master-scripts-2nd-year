@@ -1,0 +1,1 @@
+/usr/bin/g++ -g CMakeFiles/opengl.dir/main.cpp.o -o opengl  /usr/lib/x86_64-linux-gnu/libGL.so /usr/lib/x86_64-linux-gnu/libGLU.so /usr/lib/x86_64-linux-gnu/libglut.so /usr/lib/x86_64-linux-gnu/libGLEW.so 

@@ -1,0 +1,43 @@
+# Librairies génériques
+numpy 
+scipy
+opencv-python
+notebook
+jupyter
+pandas			# required package for plotly
+Pillow
+msicpe          # inhouse CPE package 
+
+## Librairies affichage
+matplotlib
+plotly
+
+## Info graphique (TSI)
+libigl
+
+## Audio 
+sounddevice
+#pyaudio
+
+## ---------------
+## LIB MAJEURE IMI
+
+## Recalage/Reco3D
+PyMCubes
+itk
+
+## TP tomo
+# itk-rtk>=2.4.1		#ERROR: Could not find a version that satisfies the requirement itk-rtk>=2.4.1 (from versions: 2.0.1)
+
+## TP DL/ML
+scikit-image 
+scikit-learn
+h5py
+torch
+torchvision
+
+## Compression
+PyWavelets
+
+## Optimisation
+tqdm

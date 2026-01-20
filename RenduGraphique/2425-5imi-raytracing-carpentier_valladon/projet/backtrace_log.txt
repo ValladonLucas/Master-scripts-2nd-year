@@ -1,0 +1,13 @@
+ASSERT FAILED: [index>=0 && index<static_cast<int>(material_data.size())] with message: index -2147483648 is incorrect (should be < 4
+In file [/home/lucas/Documents/5A/2425-5imi-raytracing-carpentier_valladon/projet/src/ray_tracing/scene/scene_parameter.cpp] 
+In function [get_material]
+At line 68 
+
+0       0x5c83690a2112 ./pgm(+0x3c112) [0x5c83690a2112]
+1       0x5c836908f815 ./pgm(+0x29815) [0x5c836908f815]
+2       0x5c83690a9313 ./pgm(+0x43313) [0x5c83690a9313]
+3       0x5c83690a94cb ./pgm(+0x434cb) [0x5c83690a94cb]
+4       0x5c8369090c90 ./pgm(+0x2ac90) [0x5c8369090c90]
+5       0x754a63629d90 /lib/x86_64-linux-gnu/libc.so.6(+0x29d90) [0x754a63629d90]
+6       0x754a63629e40 __libc_start_main + 128
+7       0x5c8369090fa5 ./pgm(+0x2afa5) [0x5c8369090fa5]

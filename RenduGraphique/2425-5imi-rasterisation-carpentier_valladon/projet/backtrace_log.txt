@@ -1,0 +1,15 @@
+ASSERT FAILED: [u>=0.0f && u<=1.0f && v>=0.0f && v<=1.0f] with message: (u,v) must be in [0,1]
+In file [/home/lucas/Documents/5A/tp_projectif/projet/src/image/texture.cpp] 
+In function [operator()]
+At line 29 
+
+0       0x5f3ffa39b4a2 ./pgm(+0x3c4a2) [0x5f3ffa39b4a2]
+1       0x5f3ffa3846c8 ./pgm(+0x256c8) [0x5f3ffa3846c8]
+2       0x5f3ffa39d973 ./pgm(+0x3e973) [0x5f3ffa39d973]
+3       0x5f3ffa39e29b ./pgm(+0x3f29b) [0x5f3ffa39e29b]
+4       0x5f3ffa389f17 ./pgm(+0x2af17) [0x5f3ffa389f17]
+5       0x5f3ffa38a3bc ./pgm(+0x2b3bc) [0x5f3ffa38a3bc]
+6       0x5f3ffa388a27 ./pgm(+0x29a27) [0x5f3ffa388a27]
+7       0x711d74429d90 /lib/x86_64-linux-gnu/libc.so.6(+0x29d90) [0x711d74429d90]
+8       0x711d74429e40 __libc_start_main + 128
+9       0x5f3ffa388c95 ./pgm(+0x29c95) [0x5f3ffa388c95]
